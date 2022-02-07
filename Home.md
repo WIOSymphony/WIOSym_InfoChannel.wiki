@@ -1,5 +1,6 @@
-Welcome to the WIO Symphony_InfoChannel!
-In this wiki you will find all you need to work on WIO Symphony.
+**Welcome to the WIO Symphony_InfoChannel!**
+
+This is where you will find all you need, to work on WIO Symphony.
 
 ## This is WIO Symphony
 WIO Symphony is a web tool that supports marine spatial planning by assessing environmental impact from human activities. 
