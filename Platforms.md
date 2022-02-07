@@ -1,1 +1,0 @@
-here we go over platforms and communication forums we use 
