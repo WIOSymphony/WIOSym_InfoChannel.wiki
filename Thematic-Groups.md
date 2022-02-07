@@ -1,5 +1,3 @@
-# What is the purpose of the Thematic Groups
-
 The purpose of Thematic Groups is to create common platforms for discussing data, assumptions and models within the project. And for adding data to the project.
 
 Thematic Groups will be the main instrument for regional and national expertise to influence the maps underpinning the WIO Symphony tool.
