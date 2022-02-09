@@ -5,9 +5,9 @@ To get the project on track, there will be a virtual meeting during spring 2022.
 You are welcome to participate at ANY level of engagement during the project. For every group, there will be a Swedish Expert that moderates the work. You can find the contact information down below.
 
 **Platforms:**
-1. Codesharing on SNIC, which you could find here. 
-1. Discussion can be conducted at the Nairobi Convention Forum, here.
-1. Data sharing will be conducted on dropbox, here. 
+1. Codesharing on SNIC. 
+1. Discussion can be conducted at the Nairobi Convention Forum
+1. Data sharing will be conducted on Dropbox 
 
 The Thematic Groups will be operational until May 2022. 
 Following individual consent, participants will become recognized as part of the development team.
