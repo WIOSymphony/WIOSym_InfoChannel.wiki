@@ -1,9 +1,10 @@
-The purpose of the Thematic Groups is to create common platforms for discussing data, assumptions and models within the project.
-The Thematic Groups will be the main instrument for regional and national expertise to influence the maps underpinning the WIO Symphony tool.
+The main objective of the Thematic Groups is to create a platform where local and national experts can discuss and contribute to the data that will underlay the WIO Symphony map system.
+
+To get the project on track, there will be a virtual meeting during spring 2022. After that, the collaboration will continue online. To make this possible, the Swedish team has set up different communication platforms which are presented below. Here, you will be able to discuss and share data.
 
 You are welcome to participate at ANY level of engagement during the project. For every group, there will be a Swedish Expert that moderates the work. You can find the contact information down below.
 
-The project will be launched through a virtual meeting. Then the collaboration will continue online. We have set up three different platforms.
+**Platforms:**
 1. Codesharing on SNIC, which you could find here. 
 1. Discussion can be conducted at the Nairobi Convention Forum, here.
 1. Data sharing will be conducted on dropbox, here. 
