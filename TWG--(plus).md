@@ -1,1 +1,0 @@
-About the TWG, the Technical Working Group for WIO Symphony project.
