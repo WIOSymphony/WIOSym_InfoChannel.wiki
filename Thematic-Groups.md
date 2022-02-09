@@ -5,7 +5,7 @@ You are welcome to participate at ANY level of engagement during the project. Fo
 
 The project will be launched through a virtual meeting. Then the collaboration will continue online. We have set up three different platforms.
 1. Codesharing on SNIC, which you could find here. 
-1. Discussion can be conducted at the Nairobi Convention Forum, Here.
+1. Discussion can be conducted at the Nairobi Convention Forum, here.
 1. Data sharing will be conducted on dropbox, here. 
 
 The Thematic Groups will be operational until May 2022. 
