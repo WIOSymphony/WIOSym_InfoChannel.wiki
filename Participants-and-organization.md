@@ -10,7 +10,8 @@ The TWG Plus is the larger group, containing both TWG and contributors and exper
 
 # Swedish team
 
-The Swedish Team is a collaboration between four different Swedish institutions. The function of the team is to manage the project, arranges working meetings, provide data storage during the project, give technical training and handles communications between the different actors.
+The Swedish Team is a collaboration between four different Swedish institutions. The Swedish Team will manage the project, arrange working meetings, provide data storage, give technical training and handle communications between the different actors.
+
 **Swedish team are a collaboration between:**
 Swedish University of Agricultural Science
 The Swedish Agency for Marine life and Water Management
