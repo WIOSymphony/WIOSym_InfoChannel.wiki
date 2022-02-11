@@ -1,1 +1,1 @@
-WE NEED TO FIX FOOTHERS AND THE ORDER IN THE SIDEBAR 
+WIO Symphony project | wiosym@nairobiconvention.org | [Discussions](https://github.com/WIOSymphony/WIOSym_InfoChannel/discussions)
