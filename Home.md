@@ -16,4 +16,5 @@ Technical trainging
 Deadline giving data: XXX May
 (link to _All Events_ Past and upcoming, elsewhere, with agenda/aim, docs if we dont put docs on NCS CH-pages)
 
-[Contact us](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/Contact-us) 
+## Contact us
+[Contact us](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/5.-Contact-us) 
