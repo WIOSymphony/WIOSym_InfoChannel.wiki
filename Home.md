@@ -9,12 +9,41 @@ The tool is being co-develop by us - the Nairobi Convention, its ten member stat
 
 ## Timeline and plans
 
-(BILD)
-### Upcoming events and training
-Thematic Groups
-Technical trainging
-Deadline giving data: XXX May
-(link to _All Events_ Past and upcoming, elsewhere, with agenda/aim, docs if we dont put docs on NCS CH-pages)
+### 2022
+**Q1** January-March
+Thematic Group work 
+Technical Training on spatial modelling, GIS and R
+
+**Q2** April-June
+Thematic Group work
+Technical Training
+Deadline data contribution (May)
+6th Workshop: map review v.2
+Bilateral meetings
+
+**Q3** July-September
+Review and evaluate maps
+Revisit sensitivity scores
+Transfer software tool from Sweden to Western Indian Ocean
+
+**Q4** October-December
+Operational test
+Presentation of ready tool 
+Evaluation of tool
+
+### 2023
+**Q1 and Q2** January-June
+Launch and hand-over to Nairobi Convention
+Country-based training of users
+WIO Symphony in full operation for MSP 
+
+
+## Upcoming events and training
+
+### Thematic Groups
+
+### Technical training
+
 
 ## Contact us
 [Contact us](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/5.-Contact-us) 
