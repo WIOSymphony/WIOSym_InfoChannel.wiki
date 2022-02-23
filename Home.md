@@ -47,6 +47,7 @@ Start-up meeting 24 February 2022
 ### Technical training
 [Here](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/3.-Technical-Training#schedule-2022) you can find the schedule 
 
+You are welcome to [Sign Up for the Thematic Groups](https://www.havochvatten.se/en/eu-and-international/international-cooperation/swam-ocean/wio-symphony---a-tool-for-ecosystem-based-marine-spatial-planning/wio-symphony-thematic-groups.html) at any time.
 
 ## Contact us
 [Contact us](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/5.-Contact-us) 
