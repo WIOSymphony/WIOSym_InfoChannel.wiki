@@ -1,4 +1,3 @@
-## Timeline 
 Timeline may change as our work progresses.
 
 ### 2022
