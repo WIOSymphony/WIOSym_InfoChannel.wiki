@@ -43,7 +43,7 @@ WIO Symphony in full operation for MSP
 ### Thematic Groups
 
 ### Technical training
-[Here](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/3.-Technical-Training#schedule-2022)you can find the schedule 
+[Here](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/3.-Technical-Training#schedule-2022) you can find the schedule 
 
 
 ## Contact us
