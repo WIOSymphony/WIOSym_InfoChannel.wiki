@@ -43,6 +43,7 @@ WIO Symphony in full operation for MSP
 ### Thematic Groups
 
 ### Technical training
+Please see Technical training for schedule
 
 
 ## Contact us
