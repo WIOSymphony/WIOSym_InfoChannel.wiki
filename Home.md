@@ -1,5 +1,5 @@
 #  Welcome to the WIO Symphony Wiki
-Here you'll find all you need to work on WIO Symphony.
+Your guide to working on WIO Symphony.
 
 
 ## This is WIO Symphony
