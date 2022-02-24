@@ -1,5 +1,7 @@
 Timeline may change as our work progresses.
 
+![WIO Symphony Roadmap](https://github.com/WIOSymphony/WIOSym_InfoChannel/blob/main/wiki_bilder/Timeline%20ROADMAP%20WIO%20Symphony%20-%20TWG%20-%20web%20version.png)
+
 ### 2022
 **Q1 January-March**
 
