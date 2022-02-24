@@ -1,3 +1,5 @@
+![WhatsApp Groups](https://github.com/WIOSymphony/WIOSym_InfoChannel/blob/main/wiki_bilder/WhatsApp-groups.png) 
+
 **WIO Symphony thematic groups**
 
 Click link to sign up:
