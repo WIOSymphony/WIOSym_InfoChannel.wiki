@@ -9,10 +9,12 @@ The tool is being co-develop by us - the Nairobi Convention, its ten member stat
 
 ## Upcoming events
 * ~~24 February - Thematic Groups start-up meeting~~
-* 3 March - Technical training
+* ~~3 March - Technical training~~
 * 31 March - Technical training 
+* 7 April - DEMO of WIO Sympohny tool
+* 28 April - Technical training 
 
-Full [schedule Technical training](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/3.-Technical-Training#schedule-2022)
+[Technical training - full schedule](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/3.-Technical-Training#schedule-2022)
 
 [Thematic Groups ](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/2.-Thematic-Groups) are now live. [Sign up for the Thematic Groups](https://www.havochvatten.se/en/eu-and-international/international-cooperation/swam-ocean/wio-symphony---a-tool-for-ecosystem-based-marine-spatial-planning/wio-symphony-thematic-groups.html) at any time.
 
