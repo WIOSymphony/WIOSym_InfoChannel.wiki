@@ -10,9 +10,10 @@ The tool is being co-develop by us - the Nairobi Convention, its ten member stat
 ## Upcoming events
 * ~~24 February - Thematic Groups start-up meeting~~
 * ~~3 March - Technical training~~
-* 31 March - Technical training 
-* 7 April - DEMO of WIO Sympohny tool
-* 28 April - Technical training 
+* ~~31 March - Technical training~~
+* ~~7 April - DEMO of WIO Sympohny tool~~
+* 28 April - Technical training
+* 26 Maj - Technical training
 
 [Technical training - full schedule](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/3.-Technical-Training#schedule-2022)
 
