@@ -34,3 +34,11 @@ Timeline may change as our work progresses.
 * Launch and hand-over to Nairobi Convention
 * Country-based training of users
 * **WIO Symphony in full operation for MSP** 
+
+
+# Events
+
+## Past events
+### 2022
+24 February - Thematic Groups start-up meeting
+3 March - Technical training
