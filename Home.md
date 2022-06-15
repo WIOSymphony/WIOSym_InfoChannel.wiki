@@ -14,7 +14,7 @@ The tool is being co-develop by us - the Nairobi Convention, its ten member stat
 * ~~7 April - DEMO of WIO Sympohny tool~~
 * ~~28 April - Technical training~~
 * ~~26 May - Technical training~~
-* Deadline data contribution = 17 June ~~May~~
+* Deadline data contribution = 25 June ~~May~~
 * Review - July
 
 [Technical training - full schedule](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/3.-Technical-Training#schedule-2022)
