@@ -11,16 +11,15 @@ The tool is being co-develop by us - the Nairobi Convention, its ten member stat
 
 ## Upcoming events
 
-* ~~31 March - Technical training~~
 * ~~7 April - DEMO of WIO Sympohny tool~~
 * ~~28 April - Technical training~~
-* 26 May - Technical training
-* Deadline data contribution = May
+* ~~26 May - Technical training~~
+* Deadline data contribution = 17 June ~~May~~
 * Review - July
 
 [Technical training - full schedule](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/3.-Technical-Training#schedule-2022)
 
-[Thematic Groups ](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/2.-Thematic-Groups) are now live - [find groups here](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/2.-Thematic-Groups). 
+[Thematic Groups ](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/2.-Thematic-Groups) are clsoing - [find groups here](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/2.-Thematic-Groups). 
 
 
 ## Contact us
