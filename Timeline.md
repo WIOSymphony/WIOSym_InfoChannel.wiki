@@ -40,5 +40,6 @@ Timeline may change as our work progresses.
 
 ## Past events
 ### 2022
-24 February - Thematic Groups start-up meeting
-3 March - Technical training
+* 24 February - Thematic Groups start-up meeting
+* 3 March - Technical training
+* 31 March - Technical training
