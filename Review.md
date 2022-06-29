@@ -3,9 +3,9 @@
 You review –> Better tool –> Better decisions.   
   
   
-Review will close 29 June. 
+Review will close 29 July. 
 
-After June, the Swedish team will process all comments and suggestions. Later we will also try to give feedback on how your comments improved the WIO Symphony tool. 
+After July, the Swedish team will process all comments and suggestions. Later we will also try to give feedback on how your comments improved the WIO Symphony tool. 
 
 
 **Go to the WIO Symphony review app** https://wiosym.shinyapps.io/wiosym/.
