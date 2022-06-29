@@ -1,6 +1,5 @@
-Timeline may change as our work progresses.
-
 ![WIO Symphony Roadmap](https://github.com/WIOSymphony/WIOSym_InfoChannel/blob/main/wiki_bilder/Timeline%20ROADMAP%20WIO%20Symphony%20-%20TWG%20-%20web%20version.png)
+Timeline may change as our work progresses.
 
 ### 2022
 **Q1 January-March**
@@ -43,3 +42,5 @@ Timeline may change as our work progresses.
 * 24 February - Thematic Groups start-up meeting
 * 3 March - Technical training
 * 31 March - Technical training
+* 7 April - DEMO of WIO Sympohny tool
+* 28 April - Technical training
