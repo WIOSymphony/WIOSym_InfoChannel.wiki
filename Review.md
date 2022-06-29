@@ -17,15 +17,17 @@ After July, the Swedish team will process all comments and suggestions. Later we
 
 3. You see layers on the left, and information about each layer on the right, under four tabs.
 
-4. We advise you to write your comments in an own, separate document first, and then paste it into the review app. Because otherwise you risk losing your writing if the review app crashes.
+4. Keep in mind that the WIO Symphony tool with its models and layers are meant to be used on a regional level for the Western Indian Ocean region as a whole. Therefor, fine details can be hard to detect, because models are adjusted to a grid size of 1km. (The background data however may still consist of high resolution data including finer details.)
 
-5. Click on _Add comment_ to add a comment.
+5. We advise you to write your comments in an own, separate document first, and then paste it into the review app. Because otherwise you risk losing your writing if the review app crashes.
 
-6. Write your comment and your name. Everything else is optional. That means that if you want, you can also suggest an action, and add your organization and email so that we may get in touch in case that would help.
+6. Click on _Add comment_ to add a comment.
 
-7. Click _Send_ to send your comment.
+7. Write your comment and your name. Everything else is optional. That means that if you want, you can also suggest an action, and add your organization and email so that we may get in touch in case that would help.
 
-8. Review and comment on as many layers and tabs as you want. 
+8. Click _Send_ to send your comment.
+
+9. Review and comment on as many layers and tabs as you want. 
 
 Thank you!
 
