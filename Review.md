@@ -1,9 +1,8 @@
-**It’s time to review! All members of the technical working group as well as national contributors and experts are encouraged to now review the models to be used. Your input is extremely important for validating the tool.**
+**Thank you for reviewing! Reviewing closed 29 July 2022.**
 
 You review –> Better tool –> Better decisions.   
-  
-  
-Review will close 29 July. 
+
+All members of the technical working group as well as national contributors and experts were encouraged to review the models to be used. Your input is extremely important for validating the tool.  
 
 After July, the Swedish team will process all comments and suggestions. Later we will also try to give feedback on how your comments improved the WIO Symphony tool. 
 
