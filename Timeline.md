@@ -24,7 +24,7 @@ Timeline may change as our work progresses.
 **Q4 October-December**
 
 * Operational test
-* Presentation of ready tool 
+* Presentation of ready tool -- [Launch event at WIOMSA Symposium (pdf)](https://symposium.wiomsa.org/wp-content/uploads/2022/08/2.-WIO-Symphony-tool.pdf)
 * Evaluation of tool
 
 ### 2023
