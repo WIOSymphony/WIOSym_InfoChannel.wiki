@@ -1,13 +1,15 @@
 **Thank you for reviewing! Reviewing closed 29 July 2022.**
 
+[**These are the comments we recieved** (xls)](https://github.com/WIOSymphony/WIOSym_InfoChannel/files/9453924/WIO.Symphony.Review.comments.xlsx)
+
 You review –> Better tool –> Better decisions.   
+
+  
+The Swedish team is processing all comments and suggestions. Later we will also try to give feedback on how your comments improved the WIO Symphony tool. 
 
 All members of the technical working group as well as national contributors and experts were encouraged to review the models to be used. Your input is extremely important for validating the tool.  
 
-After July, the Swedish team will process all comments and suggestions. Later we will also try to give feedback on how your comments improved the WIO Symphony tool. 
-
-
-**Go to the WIO Symphony review app** https://wiosym.shinyapps.io/wiosym/.
+The review took place in the WIO Symphony review app https://wiosym.shinyapps.io/wiosym/.
   ____
 
 ## Guide: How to review
