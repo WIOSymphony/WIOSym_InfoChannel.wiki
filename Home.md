@@ -8,7 +8,8 @@ WIO Symphony is a web tool that supports marine spatial planning by assessing th
 The tool is being co-develop by us - the Nairobi Convention, its ten member states, and a Swedish team of government agencies. 
 
 ### Review
-[Thank you for reviewing](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/Review)
+Thank you for reviewing!  
+[Check out the comments we got](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/Review)
 
 ### Demo of Symphony
 [Watch a beta version demo of Symphony.](https://www.youtube.com/watch?v=Y-FRgADDj24) This demo gives you an idea of what you will be able to do in the WIO Symphony tool for the Western Indian Ocean – coming at the end of 2022.
