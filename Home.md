@@ -19,7 +19,7 @@ Thank you for reviewing!
 * ~~26 May - Technical training~~
 * ~~Deadline data contribution = 25 June~~ ~~May~~ 
 * ~~4-29 July - [Review](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/Review)~~
-* October - Launch of tool
+* 11 October - [Launch event at WIOMSA Sci Symp](https://symposium.wiomsa.org/wp-content/uploads/2022/08/2.-WIO-Symphony-tool.pdf)
 
 [Technical training - full schedule](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/3.-Technical-Training#schedule-2022)
 
