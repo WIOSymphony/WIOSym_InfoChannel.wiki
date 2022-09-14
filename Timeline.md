@@ -44,3 +44,6 @@ Timeline may change as our work progresses.
 * 31 March - Technical training
 * 7 April - DEMO of WIO Sympohny tool
 * 28 April - Technical training
+* 26 May - Technical training
+* Deadline data contribution = 25 June ~~May~~ 
+* 1 Sept - Technical training
