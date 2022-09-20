@@ -18,7 +18,7 @@ Thank you for reviewing!
 * ~~4-29 July - [Review](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/Review)~~
 * 29 September - Technical training 9
 * 8-9 October - Pre-launch workshop invited TWG members (see email)
-* 11 October - [Launch event at WIOMSA Sci Symp](https://symposium.wiomsa.org/wp-content/uploads/2022/08/2.-WIO-Symphony-tool.pdf)
+* 11 October - [Launch event at WIOMSA Sci Symp](https://www.nairobiconvention.org/events/wio-symphony-launch/) - new page!
 * 27 October - Technical training 10
 * 24 November -	Technical training 11
 
