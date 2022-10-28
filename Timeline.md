@@ -41,9 +41,17 @@ Timeline may change as our work progresses.
 ### 2022
 * 24 February - Thematic Groups start-up meeting
 * 3 March - Technical training
-* 31 March - Technical training
+* 31 March - Technical training  
+  
 * 7 April - DEMO of WIO Sympohny tool
 * 28 April - Technical training
-* 26 May - Technical training
+* 26 May - Technical training  
+  
 * Deadline data contribution = 25 June ~~May~~ 
 * 1 Sept - Technical training
+* 4-29 July - [Review](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/Review)
+* 29 September - Technical training 9
+
+* 8-9 October - Pre-launch workshop invited TWG members (see email)
+* 11 October - [Launch event at WIOMSA Sci Symp](https://www.nairobiconvention.org/events/wio-symphony-launch/) - new page! Success!
+* 27 October - Technical training 10
