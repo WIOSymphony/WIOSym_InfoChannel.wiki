@@ -55,3 +55,6 @@ Timeline may change as our work progresses.
 * 8-9 October - Pre-launch workshop invited TWG members (see email)
 * 11 October - [Launch event at WIOMSA Sci Symp](https://www.nairobiconvention.org/events/wio-symphony-launch/) - new page! Success!
 * 27 October - Technical training 10
+
+* 24 November - Technical training 11
+* 28 November-1 December - NC MSP TWG + WIO Information Management Strategy (IMS) working group joint training (NCS's event)
