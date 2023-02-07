@@ -8,13 +8,12 @@ WIO Symphony is a web tool that supports marine spatial planning by assessing th
 The tool is being co-develop by us - the Nairobi Convention, its ten member states, and a Swedish team of government agencies. 
 
 ### We are live!
-Check out our beta-version: https://symphony.nairobiconvention.org/login. Here is a [user manual (pdf)](https://github.com/WIOSymphony/WIOSym_InfoChannel/files/10229668/WIO.Symphony.user.manual.2022-11-30.pdf)
-
-### Review
-Thank you for reviewing! [Check out the comments we got](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/Review)
+Check out our beta-version: https://symphony.nairobiconvention.org/login.  
+Here is the [user manual (pdf)](https://github.com/WIOSymphony/WIOSym_InfoChannel/files/10229668/WIO.Symphony.user.manual.2022-11-30.pdf)
 
 ### Demo of Symphony
-[Watch a beta version demo of Symphony.](https://www.youtube.com/watch?v=Y-FRgADDj24) This demo gives you an idea of what you will be able to do in the WIO Symphony tool for the Western Indian Ocean – coming at the end of 2022.
+Working on demo... [View user interface on project web](https://www.havochvatten.se/wio-symphony).  
+[Watch a demo of Swedish Symphony.](https://www.youtube.com/watch?v=Y-FRgADDj24) That demo gives you an idea of what you will be able to do in the WIO Symphony tool for the Western Indian Ocean.
 
 ## Upcoming events
 * ~~24 November -	Technical training 11~~
@@ -24,7 +23,8 @@ Thank you for reviewing! [Check out the comments we got](https://github.com/WIOS
 
 [Technical training - full schedule](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/3.-Technical-Training#schedule-2022)
 
-[Thematic Groups ](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/2.-Thematic-Groups) are closed. 
+### Review
+Thank you for reviewing! [Check out the comments we got](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/Review)
 
 ## Contact us
 Go to [contact info](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/5.-Contact-us) 
