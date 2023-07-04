@@ -38,6 +38,13 @@ Timeline may change as our work progresses.
 # Events
 
 ## Past events
+### 2023
+* New year, new possibilities! :)
+* April - Nairobi Convention management training 
+* 26 May - User training Mozambique team
+* 19 June - User training Madagascar team
+
+
 ### 2022
 * 24 February - Thematic Groups start-up meeting
 * 3 March - Technical training
