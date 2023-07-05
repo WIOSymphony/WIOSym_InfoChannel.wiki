@@ -16,9 +16,9 @@ Working on demo... [View user interface on project web](https://www.havochvatten
 [Watch a demo of Swedish Symphony.](https://www.youtube.com/watch?v=Y-FRgADDj24) That demo gives you an idea of what you will be able to do in the WIO Symphony tool for the Western Indian Ocean.
 
 ## Upcoming events
-* Country-based training of users
+* 14 July - Update of code to version 1.11 - [Save your work before that!](https://www.nairobiconvention.org/wio-symphony/) 
 * Update of four data layers
-* Update of code to version 1.11 
+* Country-based training of users
 * October - National Data Centers technical training on data updates
 
 [Technical training - full schedule](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/3.-Technical-Training#schedule-2022)
