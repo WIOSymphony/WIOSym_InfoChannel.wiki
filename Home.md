@@ -9,7 +9,7 @@ The tool is being co-developed by us - the Nairobi Convention, its ten member st
 
 ### We are live!
 Check out the full version: https://symphony.nairobiconvention.org/login.  
-The :information_source: [WIO Symphony user manual](https://github.com/WIOSymphony/WIOSym_InfoChannel/files/13658783/WIO.Symphony.user.manual.pdf) is available on our draft [support page](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/5.-Support).
+The [WIO Symphony user manual](https://github.com/WIOSymphony/WIOSym_InfoChannel/files/13658783/WIO.Symphony.user.manual.pdf) is available on our draft [support page](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/5.-Support).
 
 ### Demo of Symphony
 [View the user interface on project web](https://www.havochvatten.se/wio-symphony).  
