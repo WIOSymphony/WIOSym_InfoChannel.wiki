@@ -9,7 +9,7 @@ The tool is being co-developed by us - the Nairobi Convention, its ten member st
 
 ### We are live!
 Check out the full version: https://symphony.nairobiconvention.org/login.  
-The [WIO Symphony user manual](https://github.com/WIOSymphony/WIOSym_InfoChannel/files/13658783/WIO.Symphony.user.manual.pdf) is available on our draft [support page](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/5.-Support).
+The WIO Symphony user manual is available on our [support page](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/5.-Support).
 
 ### Demo of Symphony
 [View the user interface on project web](https://www.havochvatten.se/wio-symphony).  
@@ -23,8 +23,9 @@ The actual instance used by WIO Symphony is built from a branch called main-wio,
 ## Upcoming events
 * ~~14 July - Updated code to version 1.11 - [Save your work before that!](https://www.nairobiconvention.org/wio-symphony/)~~ 
 * ~~Update of four data layers~~
+* ~~October - National Data Centers technical training on data updates~~
 * Country-based training of users
-* October - National Data Centers technical training on data updates
+
 
 [Technical training - get the materials](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/3.-Technical-Training#schedule-2022)
 
