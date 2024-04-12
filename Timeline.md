@@ -1,3 +1,23 @@
+### 2024
+
+**Q1 January-March**  
+* Improvemnets to user interface 
+* User survey
+* Data managemenet
+* Findable on ODIS
+
+**Q2 April-June**  
+* to be decided   
+
+**Q3 July-September**  
+* to be decided   
+
+**Q4 October-December**  
+* to be decided   
+
+### 2021 to 2023
+
+
 ![WIO Symphony Roadmap](https://github.com/WIOSymphony/WIOSym_InfoChannel/blob/main/wiki_bilder/Timeline%20ROADMAP%20WIO%20Symphony%20-%20TWG%20-%20web%20version.png)
 Timeline may change as our work progresses.
 
