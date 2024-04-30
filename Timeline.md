@@ -1,4 +1,5 @@
-### 2024
+# Timeline 2024
+Timeline may change  
 
 **Q1 January-March**  
 * Improvemnets to user interface 
@@ -7,19 +8,58 @@
 * Findable on ODIS
 
 **Q2 April-June**  
-* to be decided   
+* Sharing of survey results  
 
 **Q3 July-September**  
 * to be decided   
 
 **Q4 October-December**  
-* to be decided   
+* Training data etc   
+* to be decided
 
-### 2021 to 2023
+
+
+# Past events
+### 2024
+...
+
+### 2023
+* New year, new possibilities! :)
+* April - Nairobi Convention management training 
+* 26 May - User training Mozambique team
+* 14 July - Updated code to version 1.11 - [Save your work before that!](https://www.nairobiconvention.org/wio-symphony/)
+* Update of 4 data layers
+* 19 June - User training Madagascar team
+* November - MSP + IMS training "National Data Centers" technical training on data updates
+
+
+### 2022
+* 24 February - Thematic Groups start-up meeting
+* 3 March - Technical training
+* 31 March - Technical training  
+  
+* 7 April - DEMO of WIO Sympohny tool
+* 28 April - Technical training
+* 26 May - Technical training  
+  
+* Deadline data contribution = 25 June ~~May~~ 
+* 1 Sept - Technical training
+* 4-29 July - [Review](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/Review)
+* 29 September - Technical training 9
+
+* 8-9 October - Pre-launch workshop invited TWG members (see email)
+* 11 October - [Launch event at WIOMSA Sci Symp](https://www.nairobiconvention.org/events/wio-symphony-launch/) - new page! Success!
+* 27 October - Technical training 10
+
+* 24 November - Technical training 11
+* 28 November-1 December - NC MSP TWG + WIO Information Management Strategy (IMS) working group joint training (NCS's event)
+
+# Road map 2021 to 2023
 
 
 ![WIO Symphony Roadmap](https://github.com/WIOSymphony/WIOSym_InfoChannel/blob/main/wiki_bilder/Timeline%20ROADMAP%20WIO%20Symphony%20-%20TWG%20-%20web%20version.png)
-Timeline may change as our work progresses.
+Success! Tool launched, co-development phase one done, mission accomplished.
+
 
 ### 2022
 **Q1 January-March**
@@ -53,35 +93,3 @@ Timeline may change as our work progresses.
 * Launch and hand-over to Nairobi Convention
 * Country-based training of users
 * **WIO Symphony in full operation for MSP** 
-
-
-# Events
-
-## Past events
-### 2023
-* New year, new possibilities! :)
-* April - Nairobi Convention management training 
-* 26 May - User training Mozambique team
-* 19 June - User training Madagascar team
-
-
-### 2022
-* 24 February - Thematic Groups start-up meeting
-* 3 March - Technical training
-* 31 March - Technical training  
-  
-* 7 April - DEMO of WIO Sympohny tool
-* 28 April - Technical training
-* 26 May - Technical training  
-  
-* Deadline data contribution = 25 June ~~May~~ 
-* 1 Sept - Technical training
-* 4-29 July - [Review](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/Review)
-* 29 September - Technical training 9
-
-* 8-9 October - Pre-launch workshop invited TWG members (see email)
-* 11 October - [Launch event at WIOMSA Sci Symp](https://www.nairobiconvention.org/events/wio-symphony-launch/) - new page! Success!
-* 27 October - Technical training 10
-
-* 24 November - Technical training 11
-* 28 November-1 December - NC MSP TWG + WIO Information Management Strategy (IMS) working group joint training (NCS's event)
