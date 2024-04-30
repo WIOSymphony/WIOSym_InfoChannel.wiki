@@ -21,10 +21,10 @@ The source code for Symphony is available publicly at [MSP-Symphony](https://git
 The actual instance used by WIO Symphony is built from a branch called main-wio, on a forked repository that you can find as [main-wio](https://github.com/munyaoe/MSP-Symphony/tree/main-wio) on GitHub.
 
 ## Upcoming events
-* ~~14 July - Updated code to version 1.11 - [Save your work before that!](https://www.nairobiconvention.org/wio-symphony/)~~ 
-* ~~Update of four data layers~~
-* ~~October - National Data Centers technical training on data updates~~
-* Country-based training of users
+* Migration of tool to UN Corporate
+* Version update, new features
+* 21-25 October Training data etc.
+* Possibly more country-based training of users
 
 
 [Technical training - get the materials](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/3.-Technical-Training#schedule-2022)
