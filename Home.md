@@ -5,11 +5,15 @@ Your guide to working on WIO Symphony.
 ## This is WIO Symphony
 WIO Symphony is a web tool that supports marine spatial planning by assessing the environmental impact of human activities. 
 
-The tool is being co-developed by us - the Nairobi Convention, its ten member states, and a Swedish team of government agencies. 
+The tool was co-developed by us - the Nairobi Convention, its ten member states, and a Swedish team of government agencies. 
 
-### We are live!
-Check out the full version: https://symphony.nairobiconvention.org/login.  
-The WIO Symphony user manual is available on our [support page](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/5.-Support).
+### Support 
+Visit our [support page](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/5.-Support).  
+User manual is available. 
+
+### Go to tool
+https://symphony.nairobiconvention.org/login.  
+
 
 ### Demo of Symphony
 [View the user interface on project web](https://www.havochvatten.se/wio-symphony).  
