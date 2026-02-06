@@ -18,10 +18,9 @@ Timeline may change
 * to be decided
 
 
-
 # Past events
 ### 2024
-...
+* 21-25 October Training data etc. 
 
 ### 2023
 * New year, new possibilities! :)
