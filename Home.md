@@ -32,7 +32,6 @@ https://symphony.nairobiconvention.org/login.
 ## Upcoming events
 * Migration of tool to UN Corporate
 * Version update, new features
-* 21-25 October Training data etc.
 * Possibly more country-based training of users
 
 
