@@ -11,7 +11,7 @@ The tool is co-developed by us - the Nairobi Convention, its ten member states, 
 Visit our [support page](https://github.com/WIOSymphony/WIOSym_InfoChannel/wiki/5.-Support). User manual is available there.   
 
 ### View the tool from outside
-[View the user interface on project web](https://www.havochvatten.se/wio-symphony). Or [watch a demo of the Swedish Symphony.](https://www.youtube.com/watch?v=Y-FRgADDj24) That demo gives you an idea of what you can do in the WIO Symphony tool for the Western Indian Ocean.
+[View the user interface on project web](https://www.havochvatten.se/wio-symphony). Or [watch a demo of the Swedish Symphony.](https://play.mediaflow.com/ovp/11/84CBS3LVFW) That demo gives you an idea of what you can do in the WIO Symphony tool for the Western Indian Ocean.
 
 ### Get the data 
 List of layers
